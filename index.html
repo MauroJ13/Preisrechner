@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Preisrechner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="calculator-container">
+        <h1>Preisrechner</h1>
+
+        <div class="order-buttons-grid">
+          <div class="order-button" onclick="addItemToOrder('Kaffee', 3.5)">
+            <span>Kaffee</span
+            ><span class="order-button-item-price">3,50£</span>
+          </div>
+          <div class="order-button" onclick="addItemToOrder('Tee', 2.5)">
+            <span>Tee</span><span class="order-button-item-price">2,50£</span>
+          </div>
+          <div
+            class="order-button"
+            onclick="addItemToOrder('Apfelschorle', 4.0)"
+          >
+            <span>Apfelschorle</span
+            ><span class="order-button-item-price">4,00£</span>
+          </div>
+          <div class="order-button" onclick="addItemToOrder('Wasser', 2.0)">
+            <span>Wasser</span
+            ><span class="order-button-item-price">2,00£</span>
+          </div>
+
+          <div class="order-button" onclick="addItemToOrder('Bratwurst', 5.5)">
+            <span>Bratwurst</span
+            ><span class="order-button-item-price">5,50£</span>
+          </div>
+          <div class="order-button" onclick="addItemToOrder('Schnitzel', 12.5)">
+            <span>Schnitzel</span
+            ><span class="order-button-item-price">12,50£</span>
+          </div>
+          <div class="order-button" onclick="addItemToOrder('Currywurst', 6.0)">
+            <span>Currywurst</span
+            ><span class="order-button-item-price">6,00£</span>
+          </div>
+          <div class="order-button" onclick="addItemToOrder('Brezel', 4.5)">
+            <span>Brezel</span
+            ><span class="order-button-item-price">4,50£</span>
+          </div>
+
+          <div
+            class="order-button"
+            onclick="addItemToOrder('Käsespätzle', 8.0)"
+          >
+            <span>Käsespätzle</span
+            ><span class="order-button-item-price">8,00£</span>
+          </div>
+          <div class="order-button" onclick="addItemToOrder('Pommes', 3.5)">
+            <span>Pommes</span
+            ><span class="order-button-item-price">3,50£</span>
+          </div>
+          <div
+            class="order-button"
+            onclick="addItemToOrder('Apfelstrudel', 4.5)"
+          >
+            <span>Apfelstrudel</span
+            ><span class="order-button-item-price">4,50£</span>
+          </div>
+          <div class="order-button" onclick="addItemToOrder('Berliner', 3.0)">
+            <span>Berliner</span
+            ><span class="order-button-item-price">3,00£</span>
+          </div>
+
+          <div
+            class="order-button"
+            onclick="addItemToOrder('Schwarzwälder', 5.0)"
+          >
+            <span>Schwarzwälder</span
+            ><span class="order-button-item-price">5,00£</span>
+          </div>
+          <div class="order-button" onclick="addItemToOrder('Brötchen', 2.5)">
+            <span>Brötchen</span
+            ><span class="order-button-item-price">2,50£</span>
+          </div>
+          <div class="order-button" onclick="addItemToOrder('Leberkäse', 7.0)">
+            <span>Leberkäse</span
+            ><span class="order-button-item-price">7,00£</span>
+          </div>
+          <div
+            class="order-button"
+            onclick="addItemToOrder('Kartoffelsalat', 6.5)"
+          >
+            <span>Kartoffelsalat</span
+            ><span class="order-button-item-price">6,50£</span>
+          </div>
+        </div>
+
+        <div class="total-container">
+          <span>Gesamt</span><span id="total-value">0.00£</span>
+        </div>
+
+        <div class="button" id="reset" onclick="reset()">Zurücksetzen</div>
+
+        <div class="checkout-container">
+          <div class="checkout-location-container">
+            <div class="button" id="inhouse" onclick="checkoutInHouse()">
+              Vor Ort
+            </div>
+            <div class="button" id="delivery" onclick="checkoutDelivery()">
+              Lieferung
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="orders-container">
+        <h1>Bestellungen</h1>
+        <div class="orders-items" id="orders-items"></div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
